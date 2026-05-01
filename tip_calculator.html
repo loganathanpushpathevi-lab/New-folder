@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Tip Calculator</title>
+    <style>body { font-family: sans-serif; padding: 20px; }</style>
+</head>
+<body>
+    <h1>Tip Calculator</h1>
+    <p>Bill Amount: $<strong id="bill-amount">50.00</strong></p>
+    <p>Tip Percentage: <strong id="tip-percentage">18</strong>%</p>
+    <hr>
+    <h3>Tip Amount: $<span id="tip-amount">--</span></h3>
+    <h2>Total Bill: $<span id="total-bill">--</span></h2>
+    <script>
+        // --- DO NOT EDIT THIS PART --
+        const billString = document.getElementById('bill-amount').textContent;
+        const tipPercentString = document.getElementById('tip-percentage').textContent;
+        const tipAmountElement = document.getElementById('tip-amount');
+        const totalBillElement = document.getElementById('total-bill');
+        // --- YOUR LOGIC HERE --
+        // 1. Convert the bill and tip percentage strings to numbers.
+        const bill = Number(billString);
+        const tipPercent = Number(tipPercentString);
+        // 2. Calculate the tip amount.
+        //    Hint: A percentage is (value / 100). So, 18% is 0.18.
+        const tipAmount = bill*(tipPercent/100);
+        // 3. Calculate the total bill (bill + tip).
+        const totalBill = bill+tipAmount;
+// 4. Update the text on the page.
+tipAmountElement.textContent = tipAmount.toFixed(2);
+totalBillElement.textContent = totalBill.toFixed(2);
+</script>
+</body>
+</html>

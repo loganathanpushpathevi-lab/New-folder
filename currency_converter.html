@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Currency Converter</title>
+    <style>body { font-family: sans-serif; padding: 20px; }</style>
+</head>
+<body>
+    <h1>Currency Converter</h1>
+    <h3>USD to EUR</h3>
+    <p>Amount in USD: <strong id="usd-amount">150</strong></p>
+    <p>Current Rate (1 USD to EUR): <strong id="exchange-rate">0.92</strong></p>
+    <hr>
+    <h2>Amount in EUR: <span id="eur-amount">--</span></h2>
+    <script>
+        // --- DO NOT EDIT THIS PART --
+        // This code gets the text from the HTML elements above.
+        // Notice the values are STRINGS!
+        const usdValueString = document.getElementById('usd-amount').textContent;
+        const exchangeRateString = document.getElementById('exchange-rate').textContent;
+        const eurAmountElement = document.getElementById('eur-amount');
+        
+        // --- YOUR LOGIC HERE --
+
+        
+        // 1. Convert the string values to numbers.
+        //    Hint: Use Number()
+        const usdValue = Number(usdValueString);
+        const exchangeRate = Number(exchangeRateString);
+        
+        // 2. Calculate the equivalent amount in EUR.
+        const eurValue =usdValue*exchangeRate;
+        
+        // 3. Update the text on the page to show the result.
+        //    (We've done this part for you!)
+        eurAmountElement.textContent = eurValue.toFixed(2); // .toFixed(2) rounds to 2
+        //  decimal places
+
+     
+    </script>
+</body>
+</html>
